@@ -1,0 +1,242 @@
+无限降临 · 雪原入境 | base-audio 现场录音与声音设计
+5.6.7 使用 46 条直接取样的录音来源及原创调制音，共 44 段游戏采样。以下列出声音作者、原始页面与加工方式。
+本版所用 Freesound 录音和声音设计按下列原始条目与 Openverse 元数据标为 CC0 1.0。
+https://creativecommons.org/publicdomain/zero/1.0/
+只覆盖列出的声音，不涉及游戏中的图像、程序或其他内容。
+Freesound 部分采用 HQ MP3 预览，裁切、单声道混合、滤波、峰值整形、首尾淡化，按需要倒放、变速或叠层，32 kHz Ogg Vorbis。
+另有本项目为两种光束制作的相位调制扫频与持续泛音（-1 至 -4），未使用影视音轨。
+方括号中的编号沿用原始音库编号。多个来源可能用于同一段游戏音效。
+
+[4] air show flyby 2007-08-18.wav — xyzr_kx / Freesound · CC0 1.0
+https://freesound.org/people/xyzr_kx/sounds/40625/
+https://cdn.freesound.org/previews/40/40625_31076-hq.mp3
+片段 rush
+
+[5] F-18 hornet pass 01.wav — FreqMan / Freesound · CC0 1.0
+https://freesound.org/people/FreqMan/sounds/135495/
+https://cdn.freesound.org/previews/135/135495_92661-hq.mp3
+片段 jetB
+
+[6] Jet Flyby — Roshambo40 / Freesound · CC0 1.0
+https://freesound.org/people/Roshambo40/sounds/721250/
+https://cdn.freesound.org/previews/721/721250_5829168-hq.mp3
+片段 jetA
+
+[16] Explosion at a construction site.wav — Ohrwurm / Freesound · CC0 1.0
+https://freesound.org/people/Ohrwurm/sounds/97896/
+https://cdn.freesound.org/previews/97/97896_866470-hq.mp3
+片段 barrier, split
+
+[19] Thunder, Close — Fission9 / Freesound · CC0 1.0
+https://freesound.org/people/Fission9/sounds/505113/
+https://cdn.freesound.org/previews/505/505113_9395330-hq.mp3
+片段 tail
+
+[21] Welding_Electric Sparks.wav — weaveofkev / Freesound · CC0 1.0
+https://freesound.org/people/weaveofkev/sounds/396240/
+https://cdn.freesound.org/previews/396/396240_453602-hq.mp3
+片段 spark, split
+
+[22] jacobs ladder from side.wav — parabolix / Freesound · CC0 1.0
+https://freesound.org/people/parabolix/sounds/449013/
+https://cdn.freesound.org/previews/449/449013_1036771-hq.mp3
+片段 current, coil, lattice
+
+[23] highvoltagearc.wav — Sclolex / Freesound · CC0 1.0
+https://freesound.org/people/Sclolex/sounds/210878/
+https://cdn.freesound.org/previews/210/210878_985466-hq.mp3
+片段 deep, split
+
+[25] steelcable_deck_contact2.wav — vnss / Freesound · CC0 1.0
+https://freesound.org/people/vnss/sounds/100401/
+https://cdn.freesound.org/previews/100/100401_57225-hq.mp3
+片段 current, ring, whirl, pull, coil
+
+[26] rusty cables.wav — jaava73 / Freesound · CC0 1.0
+https://freesound.org/people/jaava73/sounds/54274/
+https://cdn.freesound.org/previews/54/54274_359482-hq.mp3
+片段 teeth, collapse
+
+[28] Hard metal impact — ronnyver / Freesound · CC0 1.0
+https://freesound.org/people/ronnyver/sounds/488589/
+https://cdn.freesound.org/previews/488/488589_7015196-hq.mp3
+片段 clang
+
+[29] Metal Impact Container 1 4.wav — Sheyvan / Freesound · CC0 1.0
+https://freesound.org/people/Sheyvan/sounds/569406/
+https://cdn.freesound.org/previews/569/569406_3248005-hq.mp3
+片段 thump, collapse
+
+[30] Heavy Metal Impact 2 — magnuswaker / Freesound · CC0 1.0
+https://freesound.org/people/magnuswaker/sounds/614063/
+https://cdn.freesound.org/previews/614/614063_11537497-hq.mp3
+片段 ring
+
+[32] Whizzing_by_3.wav — keus92 / Freesound · CC0 1.0
+https://freesound.org/people/keus92/sounds/506906/
+https://cdn.freesound.org/previews/506/506906_3972347-hq.mp3
+片段 zip0, zip1, zip2, whirl
+
+[33] Whoosh (tiny) — Nakhas / Freesound · CC0 1.0
+https://freesound.org/people/Nakhas/sounds/569258/
+https://cdn.freesound.org/previews/569/569258_717697-hq.mp3
+片段 zip0, zip1, zip2
+
+[37] firework_rocket_ignition.ogg — derplayer / Freesound · CC0 1.0
+https://freesound.org/people/derplayer/sounds/587173/
+https://cdn.freesound.org/previews/587/587173_13123807-hq.mp3
+片段 air, pull
+
+[38] Breaking the sound barrier — thenudo / Freesound · CC0 1.0
+https://freesound.org/people/thenudo/sounds/134829/
+https://cdn.freesound.org/previews/134/134829_1417288-hq.mp3
+片段 barrier
+
+[42] snow block of snow igloo brick put down crunch or hit or pat (works at low level).wav — kyles / Freesound · CC0 1.0
+https://freesound.org/people/kyles/sounds/450848/
+https://cdn.freesound.org/previews/450/450848_612689-hq.mp3
+片段 snow
+
+[43] Walking in hard snow (crunching).WAV — DigPro120 / Freesound · CC0 1.0
+https://freesound.org/people/DigPro120/sounds/639269/
+https://cdn.freesound.org/previews/639/639269_7414526-hq.mp3
+片段 snow, collapse
+
+[44] Ventilation — AugustSandberg / Freesound · CC0 1.0
+https://freesound.org/people/AugustSandberg/sounds/237299/
+https://cdn.freesound.org/previews/237/237299_1934171-hq.mp3
+片段 shed
+
+[45] tunnel wind low constant ventilation tonal.flac — kyles / Freesound · CC0 1.0
+https://freesound.org/people/kyles/sounds/453637/
+https://cdn.freesound.org/previews/453/453637_612689-hq.mp3
+片段 deep
+
+[46] amb int air installation ventilation system drone loud — corkob / Freesound · CC0 1.0
+https://freesound.org/people/corkob/sounds/413268/
+https://cdn.freesound.org/previews/413/413268_4043130-hq.mp3
+片段 shed
+
+[57] Howling Wind — unfa / Freesound · CC0 1.0
+https://freesound.org/people/unfa/sounds/620675/
+https://cdn.freesound.org/previews/620/620675_1038806-hq.mp3
+片段 howl
+
+[58] winter wind 01c.aiff — klangfabrik / Freesound · CC0 1.0
+https://freesound.org/people/klangfabrik/sounds/117513/
+https://cdn.freesound.org/previews/117/117513_181941-hq.mp3
+片段 wind, rush
+
+[59] .223 gunside automatic.mp3 — cedarstudios / Freesound · CC0 1.0
+https://freesound.org/people/cedarstudios/sounds/148831/
+https://cdn.freesound.org/previews/148/148831_2676248-hq.mp3
+片段 burst0, burst1, burst2
+
+[60] MP5 Submachine gun in doorway.aif — Franki-01234 / Freesound · CC0 1.0
+https://freesound.org/people/Franki-01234/sounds/201667/
+https://cdn.freesound.org/previews/201/201667_3749344-hq.mp3
+片段 burst0, burst2
+
+[61] AK47 down the block.aif — Franki-01234 / Freesound · CC0 1.0
+https://freesound.org/people/Franki-01234/sounds/201669/
+https://cdn.freesound.org/previews/201/201669_3749344-hq.mp3
+片段 street0, street1, street2
+
+[62] Submachine gun automatic fire.wav — SuperPhat / Freesound · CC0 1.0
+https://freesound.org/people/SuperPhat/sounds/417689/
+https://cdn.freesound.org/previews/417/417689_7542558-hq.mp3
+片段 burst0, burst1, burst2, end
+
+[65] Rapid Fire Sub Machine Gun distant.wav — SuperPhat / Freesound · CC0 1.0
+https://freesound.org/people/SuperPhat/sounds/417690/
+https://cdn.freesound.org/previews/417/417690_7542558-hq.mp3
+片段 street0, street1, street2
+
+[70] mim-23_hawk_missile_launch_1.flac — qubodup / Freesound · CC0 1.0
+https://freesound.org/people/qubodup/sounds/67544/
+https://cdn.freesound.org/previews/67/67544_71257-hq.mp3
+片段 ignition, flare, incoming, streak
+
+[71] Jet Truck.wav — Technicus / Freesound · CC0 1.0
+https://freesound.org/people/Technicus/sounds/18525/
+https://cdn.freesound.org/previews/18/18525_47107-hq.mp3
+片段 ignition, flare, incoming
+
+[73] Powerful Starship Rocket Flyby — Jace / Freesound · CC0 1.0
+https://freesound.org/people/Jace/sounds/638499/
+https://cdn.freesound.org/previews/638/638499_60285-hq.mp3
+片段 streak
+
+[74] Big dynamite explosion in an open mine (Chile) — felix.blume / Freesound · CC0 1.0
+https://freesound.org/people/felix.blume/sounds/475780/
+https://cdn.freesound.org/previews/475/475780_1661766-hq.mp3
+片段 crash, quarry, distant
+
+[75] Explosion001.wav — klangfabrik / Freesound · CC0 1.0
+https://freesound.org/people/klangfabrik/sounds/210613/
+https://cdn.freesound.org/previews/210/210613_181941-hq.mp3
+片段 ignition, quarry
+
+[76] Explosion002.wav — klangfabrik / Freesound · CC0 1.0
+https://freesound.org/people/klangfabrik/sounds/211436/
+https://cdn.freesound.org/previews/211/211436_181941-hq.mp3
+片段 flare, crash
+
+[77] 120527 09 Dynamite 4.WAV — Evan Cruder / Freesound · CC0 1.0
+https://freesound.org/people/Evan%20Cruder/sounds/160798/
+https://cdn.freesound.org/previews/160/160798_1241124-hq.mp3
+片段 distant
+
+[79] Heavy explosion in forest debris tree falling.flac — wyskoj / Freesound · CC0 1.0
+https://freesound.org/people/wyskoj/sounds/530163/
+https://cdn.freesound.org/previews/530/530163_8338966-hq.mp3
+片段 quarry
+
+[81] Laser Cannon 03.wav — klangfabrik / Freesound · CC0 1.0
+https://freesound.org/people/klangfabrik/sounds/232936/
+https://cdn.freesound.org/previews/232/232936_181941-hq.mp3
+片段 ray
+
+[82] Laser Cannon 01.wav — klangfabrik / Freesound · CC0 1.0
+https://freesound.org/people/klangfabrik/sounds/211947/
+https://cdn.freesound.org/previews/211/211947_181941-hq.mp3
+片段 skyfall
+
+[83] Laser Cannon (Type 1) — SilverIllusionist / Freesound · CC0 1.0
+https://freesound.org/people/SilverIllusionist/sounds/670136/
+https://cdn.freesound.org/previews/670/670136_7395592-hq.mp3
+片段 ray
+
+[84] heavy beam weapon — deleted_user_1941307 / Freesound · CC0 1.0
+https://freesound.org/people/deleted_user_1941307/sounds/152322/
+https://cdn.freesound.org/previews/152/152322_1941307-hq.mp3
+片段 column
+
+[85] Sci-Fi Weapon Charging 02.wav — Tim_Verberne / Freesound · CC0 1.0
+https://freesound.org/people/Tim_Verberne/sounds/514081/
+https://cdn.freesound.org/previews/514/514081_4838691-hq.mp3
+片段 prime
+
+[87] Big Laser Beam — Rickplayer / Freesound · CC0 1.0
+https://freesound.org/people/Rickplayer/sounds/575804/
+https://cdn.freesound.org/previews/575/575804_2532248-hq.mp3
+片段 skyfall, lattice, column
+
+[90] Gym Lights Powering Up — OBXJohn / Freesound · CC0 1.0
+https://freesound.org/people/OBXJohn/sounds/262510/
+https://cdn.freesound.org/previews/262/262510_3719168-hq.mp3
+片段 prime
+
+[91] transformer-hum.aif — alienistcog / Freesound · CC0 1.0
+https://freesound.org/people/alienistcog/sounds/125168/
+https://cdn.freesound.org/previews/125/125168_296888-hq.mp3
+片段 column
+
+[92] Rubble shifting.wav — Briarheart02 / Freesound · CC0 1.0
+https://freesound.org/people/Briarheart02/sounds/462162/
+https://cdn.freesound.org/previews/462/462162_9103974-hq.mp3
+片段 crash
+
+补充来源 · [83] SilverIllusionist 的改编基于 dpren 的 SciFi Gun - Mega Charge Cannon，Freesound · CC0 1.0。原作未另行取样。
+https://freesound.org/people/dpren/sounds/440147/
+

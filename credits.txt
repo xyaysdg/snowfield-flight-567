@@ -1,5 +1,5 @@
 无限降临 · 雪原入境 | base-audio 现场录音与声音设计
-5.8.1 网页版使用 46 条直接取样的录音来源及原创调制音，共 44 段游戏采样。以下列出声音作者、原始页面与加工方式。
+6.0.16 网页版使用 46 条直接取样的录音来源及原创调制音，共 44 段游戏采样。以下列出声音作者、原始页面与加工方式。
 本版所用 Freesound 录音和声音设计按下列原始条目与 Openverse 元数据标为 CC0 1.0。
 https://creativecommons.org/publicdomain/zero/1.0/
 只覆盖列出的声音，不涉及游戏中的图像、程序或其他内容。
@@ -240,3 +240,178 @@ https://cdn.freesound.org/previews/462/462162_9103974-hq.mp3
 补充来源 · [83] SilverIllusionist 的改编基于 dpren 的 SciFi Gun - Mega Charge Cannon，Freesound · CC0 1.0。原作未另行取样。
 https://freesound.org/people/dpren/sounds/440147/
 
+
+6.0.0 · 自选 57 段 / Freesound CC0 1.0 · 节选、淡入淡出与转码
+B14 · 控制室底噪
+audiovisual control room.wav / Kyodon https://freesound.org/people/Kyodon/sounds/153436/
+
+B16 · 科幻机库
+Fantasy Hangar Space 200704_0016_01.wav / szegvari https://freesound.org/people/szegvari/sounds/525036/
+
+N04 · 战前低鸣
+War Drone/Ambience / Bowesy https://freesound.org/people/Bowesy/sounds/691481/
+
+N05 · 地下掩体
+Atmosphere_SciFi_Bunker_Loop_Stereo / Nox_Sound https://freesound.org/people/Nox_Sound/sounds/817225/
+
+N06 · 库房风声
+Ambiance_Wind_Strong_Warehouse_Loop.wav / Nox_Sound https://freesound.org/people/Nox_Sound/sounds/591664/
+
+N07 · 荒漠前哨
+desert_wind.wav / DarkShroom https://freesound.org/people/DarkShroom/sounds/645305/
+
+N10 · 动力大厅
+Industrial Hall Drone / Qvantor https://freesound.org/people/Qvantor/sounds/883872/
+
+B02 · 远处空袭长鸣
+Long Air Raid Siren.wav / JalynCatbtg https://freesound.org/people/JalynCatbtg/sounds/607382/
+
+B04 · 基地集结警报
+military_alarm.wav / KIZILSUNGUR https://freesound.org/people/KIZILSUNGUR/sounds/96973/
+
+B08 · 导弹锁定
+missile lock on sound / Alxy https://freesound.org/people/Alxy/sounds/189327/
+
+F05 · 子弹擦肩
+Fly-by whiz SFX (subsonic) / modusmogulus https://freesound.org/people/modusmogulus/sounds/789222/
+
+F06 · 子弹尖啸
+Whizzby / Daleonfire https://freesound.org/people/Daleonfire/sounds/505238/
+
+P01 · 贴耳短啸
+Small projectile whiz/pew / modusmogulus https://freesound.org/people/modusmogulus/sounds/789221/
+
+P06 · 掠过后偏转
+BLLTBy_Bullet Fly By with Ricochet x 4 / harrisonlace https://freesound.org/people/harrisonlace/sounds/886465/
+
+D01 · 近距手雷
+Grenade_Fire_Eplosion_04.wav / xFromarge1 https://freesound.org/people/xFromarge1/sounds/520053/
+
+D05 · 爆破与碎石
+Explosion and Rubble/Debris / deleted_user_1887925 https://freesound.org/people/deleted_user_1887925/sounds/132929/
+
+D06 · 爆炸飞溅
+Explosion_Debris_Short_Stereo.wav / Nox_Sound https://freesound.org/people/Nox_Sound/sounds/560510/
+
+D08 · 石块散落
+Foley_Impact_Stones_Strong_Debris_Stereo_DS.wav / Nox_Sound https://freesound.org/people/Nox_Sound/sounds/554148/
+
+L03 · 持续激光束
+Laser Beam Continuous / Qvantor https://freesound.org/people/Qvantor/sounds/881254/
+
+L04 · 重型激光束
+Big Laser Beam / Rickplayer https://freesound.org/people/Rickplayer/sounds/575804/
+
+L05 · 蓄能激光枪
+Charge Up and Fire / Qvantor https://freesound.org/people/Qvantor/sounds/881264/
+
+L11 · 等离子炮
+PlasmaCannon.wav / BigDino1995 https://freesound.org/people/BigDino1995/sounds/567308/
+
+M03 · 近距火箭弹爆炸
+Rocket Blast / magnuswaker https://freesound.org/people/magnuswaker/sounds/540091/
+
+M04 · 重型弹头爆炸
+Explosion_01.wav / tommccann https://freesound.org/people/tommccann/sounds/235968/
+
+M06 · 高空闷爆
+OverheadExplosion.wav / noirenex https://freesound.org/people/noirenex/sounds/159402/
+Boom_C_06 / cabled_mess https://freesound.org/people/cabled_mess/sounds/350977/
+
+M07 · 导弹掠入轰爆
+Missile or bomb, incoming whoosh and explosion / zapsplat.com https://freesound.org/people/zapsplat.com/sounds/719426/
+
+X02 · 破片炸裂
+explosion1.wav / ReadeOnly https://freesound.org/people/ReadeOnly/sounds/186965/
+
+X03 · 大型设施爆破
+massive explosion / Hugofski https://freesound.org/people/Hugofski/sounds/177556/
+
+X04 · 山谷回爆
+Explosion005 with decay.wav / klangfabrik https://freesound.org/people/klangfabrik/sounds/232961/
+
+X06 · 低频震爆
+Deep Boom / Za-Games https://freesound.org/people/Za-Games/sounds/539968/
+
+X08 · 地平线闷爆
+Big Far Explosion / unfa https://freesound.org/people/unfa/sounds/156500/
+
+X12 · 拦截弹连环空爆
+C-RAM - Projectiles self-destruction.mp3 / gurkenjaeger13 https://freesound.org/people/gurkenjaeger13/sounds/621815/
+
+G06 · 重机枪压制射击
+HeavyMachineGun.wav / SuperPhat https://freesound.org/people/SuperPhat/sounds/396324/
+
+G08 · 远处机枪交火
+Distant Machinegun Series / unfa https://freesound.org/people/unfa/sounds/245602/
+
+G09 · 电子机枪连射
+MX5Auto_2.wav / Ghostex https://freesound.org/people/Ghostex/sounds/68036/
+
+H01 · 低空导弹掠过
+Whoosh_Passby_Jet_Long_Stereo.wav / Nox_Sound https://freesound.org/people/Nox_Sound/sounds/623015/
+Rocket Launch Boost and Burning (Version A) / TheLittleCrow https://freesound.org/people/TheLittleCrow/sounds/774245/
+
+H02 · 短程弹擦身
+Whoosh Fast Pass-By / Qvantor https://freesound.org/people/Qvantor/sounds/877978/
+Rocket Launch Boost and Burning (Version A) / TheLittleCrow https://freesound.org/people/TheLittleCrow/sounds/774245/
+
+H04 · 巡航弹过顶
+Comet, Asteroid or Rocket / IENBA https://freesound.org/people/IENBA/sounds/698696/
+
+H07 · 高空远掠
+air show flyby 2007-08-18.wav / xyzr_kx https://freesound.org/people/xyzr_kx/sounds/40625/
+
+C04 · 信号干扰
+Static Tele or Radio / AnusProductions https://freesound.org/people/AnusProductions/sounds/447405/
+
+C10 · 紧急疏散广播
+warning - evacuation in progress - leave the building - Australian female voice.wav / FunnyVoices https://freesound.org/people/FunnyVoices/sounds/546055/
+
+V01 · 直升机悬停
+UH‑60 Black Hawk Helicopter Hover Loop 1 / qubodup https://freesound.org/people/qubodup/sounds/854493/
+
+V02 · 基地上空直升机
+Helicopter flying near a military base, very loud with road and city hum, slight wind in the desert / felix.blume https://freesound.org/people/felix.blume/sounds/706415/
+
+V03 · 战斗机低空掠过
+Fighter Jet Aircraft Fly by (synthesised) / Headphaze https://freesound.org/people/Headphaze/sounds/347795/
+
+V07 · 坦克引擎
+Driving Tank Engine.flac / qubodup https://freesound.org/people/qubodup/sounds/187676/
+
+V08 · 履带装甲车
+t26_moving_01.wav / greatmganga https://freesound.org/people/greatmganga/sounds/329800/
+
+V09 · 军车低鸣
+Military Vehicle Humming.flac / qubodup https://freesound.org/people/qubodup/sounds/182793/
+
+V11 · 战机起飞
+F-15 Launch.flac / qubodup https://freesound.org/people/qubodup/sounds/187708/
+
+A02 · 坦克主炮
+Tank fire Mixed.wav / GaryQ https://freesound.org/people/GaryQ/sounds/127845/
+
+A03 · 重炮开火
+cannon.mp3 / Kneeling https://freesound.org/people/Kneeling/sounds/448002/
+
+A04 · 自行火炮
+K-55 Artillery.flac / qubodup https://freesound.org/people/qubodup/sounds/184365/
+
+A09 · 火箭弹出膛
+Rocket Launch / Jarusca https://freesound.org/people/Jarusca/sounds/521377/
+
+Y06 · 低沉滚风
+Rolling Wind - looping / ERR0 https://freesound.org/people/ERR0/sounds/210220/
+
+Y08 · 极地寒风
+Wind__Artic__Cold.wav / cobratronik https://freesound.org/people/cobratronik/sounds/117136/
+
+Y10 · 旷野风暴
+Windstorm.wav / Bengalboss25 https://freesound.org/people/Bengalboss25/sounds/262243/
+
+Y11 · 峡谷长啸
+wind_howl2_stereo.wav / swiftoid https://freesound.org/people/swiftoid/sounds/117611/
+
+Y14 · 窗框漏风
+Wind Whistling Window Frame.wav / pavelvon https://freesound.org/people/pavelvon/sounds/396533/
